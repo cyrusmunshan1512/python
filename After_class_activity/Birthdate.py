@@ -2,17 +2,19 @@
 
 print("Storing Birthdate")
 
-name = input("Enter birthdate of my first friend")
+name = input("Enter birthdate of your first friend")
 print("Birthdate of my first friend :" , name)
 
-name = input("Enter birthdate of my second friend")
+name = input("Enter birthdate of your second friend") 
+
 print("Birthdate of my second friend :" , name)
 
-name = input("Enter birthdate of my third friend")
+name = input("Enter birthdate of your third friend")
 print("Birthdate of my third friend :" , name)
 
-name = input("Enter birthdate of my fourth friend")
+name = input("Enter birthdate of your fourth friend")
 print("Birthdate of my fourth friend :" , name)
 
-name = input("Enter birthdate of my fifth friend")
+name = input("Enter birthdate of your fifth friend")
 print("Birthdate of my fifth friend :" , name)
+

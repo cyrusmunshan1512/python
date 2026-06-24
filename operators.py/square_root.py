@@ -1,0 +1,6 @@
+print("Square root of 25 is:", 25 ** 0.5)
+print("Square root of 16 is:", 16 ** 0.5)
+print("Square root of 9 is:", 9 ** 0.5)
+print("Square root of 4 is:", 4 ** 0.5)
+print("Square root of 64 is:", 64 ** 0.5)
+print("Square root of 100 is:", 100 ** 0.5)
